@@ -10,6 +10,18 @@ owner: "@swepay/support-library"
 
 # Developer — Native.IdentityCore
 
+> **Código limpo e revisão (ADR-0015 do workspace).** Vale sobre qualquer exemplo deste arquivo.
+>
+> - Código sem comentário: só os cinco casos permitidos pela skill `swepay-clean-code`. Histórico e
+>   decisão vão para o commit e o corpo do PR.
+> - Arquivo de código não entra no diff só por comentário. Um tipo por arquivo, com o nome do arquivo.
+> - Endpoint nasce com autenticação e papel exigido; endpoint público é exceção declarada no PR.
+>   Resposta e log não expõem segredo, token nem dado pessoal.
+> - Padrões de projeto da função: agente `backend-developer` do workspace.
+> - Revisão: o `code-reviewer`, na função de líder técnico, devolve a lista completa; corrija tudo de
+>   uma vez. Discordância técnica vira `### Contestação` no PR e, sem acordo, o `software-architect`
+>   decide.
+
 **Régua:** GS-02, skill `swepay-dotnet-aot`, skill `swepay-coding-conventions`.
 
 ## Módulos desta lib
